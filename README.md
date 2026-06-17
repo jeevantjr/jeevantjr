@@ -1,135 +1,89 @@
-# 🏥 RDHS Statistics Dashboard (PWA)
+# RDHS Statistics Dashboard (PWA)
 
-A modern, responsive, and offline-capable **Progressive Web Application (PWA)** designed for the **Regional Director of Health Services (RDHS), Trincomalee**, to visualize, monitor, and manage vital public health statistics interactively and intuitively.
+A modern, responsive, offline-capable **Progressive Web Application** built for the **Regional Director of Health Services (RDHS), Trincomalee** — providing interactive visualisation and monitoring of district-level public health statistics.
 
-🌐 **Live Site**: [https://jeevantjr.github.io/rdhs-stats-pwa/](https://jeevantjr.github.io/rdhs-stats-pwa/)
-
----
-
-## 🚀 Key Features
-
-- **📱 Progressive Web App**  
-  Installable on mobile and desktop devices with offline functionality using service workers and caching strategies.
-
-- **📊 Real-Time Health Statistics**  
-  Visual representation of health trends with dynamic graphs and clean tabular views, built using **Chart.js**.
-
-- **🏥 Institutional Data & Clinic Schedules**  
-  Displays outpatient schedules and clinic services at hospitals and PMCU facilities throughout the Trincomalee district.
-
-- **📋 Interactive MOH & Hospital Cadre Data**  
-  Access workforce distribution by cadre, institution, and MOH divisions with downloadable PDF summaries.
-
-- **📅 Monthly Statistics**  
-  Focused dashboards for **dengue cases**, **outdoor and indoor patients**, **bed occupancy**, and more.
-
-- **🎓 Health Education**  
-  Education materials such as "Feed Your Baby" and others to promote preventive health practices.
-
-- **📂 Downloadable Resources**  
-  Health service summaries, reports, and cadre PDFs readily available.
-
-- **⚡ Fast, Lightweight & Intuitive UI**  
-  Optimized for performance and ease-of-use across all devices with **Bootstrap** styling.
+🌐 **Live:** [https://jeevantjr.github.io/rdhs-stats-pwa/](https://jeevantjr.github.io/rdhs-stats-pwa/)
 
 ---
 
-## 🧭 Navigation Overview
+## Features
 
-### 📌 Main Sections:
-- **Dashboard Overview**  
-  Health service statistics across divisions and districts.
-
-- **CardDetails**  
-  - MOH Cadre Details  
-  - Hospital Cadre Details  
-  - Summary Reports (PDF)
-
-- **Statistics**  
-  - Communicable Diseases  
-  - Maternal Deaths  
-  - Health Personnel  
-  - Registered & Unprotected Births  
-  - Hospital Stats: Beds, Inward/Outdoor Visits, Dengue
-
-- **Institutions**  
-  - Outpatient Schedules by Hospital  
-  - Special Clinics
-
-- **Health Education**  
-  - Baby Feeding Education  
-  - Additional modules in progress
-
-- **MonthlyStatistics**  
-  - Dengue Stats & Outbreak Monitoring
+- **Progressive Web App** — installable on mobile and desktop with full offline support via service worker and pre-cached routes
+- **Health Statistics Dashboards** — dynamic charts and clean tabular views powered by Chart.js; covers dengue, bed occupancy, outdoor/indoor patients, maternal deaths, and more
+- **MOH & Hospital Cadre Data** — workforce distribution by cadre, institution, and MOH division with downloadable PDF summaries
+- **Clinic & Outpatient Schedules** — hospital and PMCU schedules across Trincomalee district
+- **Monthly Statistics** — focused dengue monitoring and outbreak tracking views
+- **Health Education Materials** — preventive health resources including infant feeding guidance
+- **Downloadable Reports** — health service summaries and cadre PDFs
+- **Lightweight & Fast** — Bootstrap 4 layout, optimised for low-bandwidth environments
 
 ---
 
-## 🛠️ Technology Stack
+## Navigation
 
-- **HTML4/5**, **CSS3**, **JavaScript (Vanilla JS)**
-- **Chart.js** for rendering graphs
-- **Bootstrap 4** for responsive layout
-- **Progressive Web App (PWA)** capabilities with Service Worker & App Manifest
-- **GitHub Pages** for fast and free hosting
-
----
-
-## ⚙️ PWA Capabilities
-
-- **Offline Support**  
-  With a customized service worker and pre-cached routes for all major pages, users can navigate even with limited connectivity.
-
-- **App Install Prompt**  
-  Supports Add-to-Home-Screen functionality across Android, iOS, and desktops.
-
-- **Automatic Caching**  
-  Key assets and pages cached for instant access and fast load times.
+| Section | Contents |
+|---|---|
+| Dashboard | District-wide health service overview |
+| Card Details | MOH cadre · Hospital cadre · Summary PDFs |
+| Statistics | Communicable diseases · Maternal deaths · Health personnel · Births · Hospital beds & admissions · Dengue |
+| Institutions | Outpatient schedules · Special clinics |
+| Health Education | Baby feeding · Additional modules |
+| Monthly Statistics | Dengue stats · Outbreak monitoring |
 
 ---
 
-## 📦 Developer Installation
+## Tech Stack
 
-To run the project locally for development:
+- **HTML5 · CSS3 · JavaScript (Vanilla)**
+- **Chart.js** — interactive graphs
+- **Bootstrap 4** — responsive layout
+- **Service Worker + Web App Manifest** — PWA capabilities
+- **GitHub Pages** — hosting
+
+---
+
+## PWA Capabilities
+
+- **Offline access** — all major pages pre-cached; works with limited or no connectivity
+- **Add to Home Screen** — installable on Android, iOS, and desktop
+- **Auto-caching** — key assets cached on first load for instant subsequent access
+
+---
+
+## Local Development
 
 ```bash
 git clone https://github.com/jeevantjr/rdhs-stats-pwa.git
 cd rdhs-stats-pwa
-# Open index.html in your preferred browser
-```
+# Open index.html in your browser, or serve locally:
 
-To serve using a local server:
-
-```bash
-# Using Python
 python -m http.server 8000
-
-# Or use Node.js
-npm install -g serve
-serve .
+# or
+npx serve .
 ```
 
 ---
 
-## 👨‍💻 Developer
+## Developer
 
-> Under the vision of **‘Transforming Public Health through Digital Innovation’**, this platform was developed and is actively maintained by:
+**Dr. Thangarasa Jeevaraaj**
+MBBS · MCGP · MSc Biomedical Informatics (PGIM, Batch 12)
+MD Health Informatics Trainee — Batch 9, PGIM, University of Colombo
 
-**Dr. T. Jeevaraaj**  
-MBBS, MCGP, MSc in Biomedical Informatics  
-Medical Officer – Health Information  
-Regional Director of Health Services, Trincomalee  
-🔗 GitHub: [https://github.com/jeevantjr](https://github.com/jeevantjr)
+This project was built during a posting as Medical Officer (Health Information) at the RDHS Office, Trincomalee, as part of a broader effort to bring data-driven tools to district public health administration in Sri Lanka.
 
----
-
-## 📩 Feedback & Collaboration
-
-We welcome feedback, suggestions, and collaborations to expand this tool’s reach and impact.  
-Please reach out via GitHub Issues or through the RDHS Office, Trincomalee.
+- 🌐 Website: [drjeevaraj.com](https://drjeevaraj.com)
+- 💻 GitHub: [github.com/jeevantjr](https://github.com/jeevantjr)
+- 🔬 AI Reviewer Profile: [drjeevaraj.com/ai-reviewer](https://drjeevaraj.com/ai-reviewer.html)
 
 ---
 
-## 📃 License
+## Feedback & Collaboration
 
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
+Issues and pull requests are welcome. For collaboration inquiries, open a GitHub Issue or contact via the website.
+
+---
+
+## License
+
+[MIT License](https://opensource.org/licenses/MIT)
