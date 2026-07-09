@@ -15,10 +15,6 @@ Also a researcher, AI reviewer, and author of seven books — including _Are You
 
 ---
 
-### 🏥 Current Role
-
----
-
 ### 🛠️ Tech Stack
 
 **Languages:** Python · PHP · JavaScript · HTML5 / CSS3 · SQL  
