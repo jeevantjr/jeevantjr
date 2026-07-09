@@ -17,18 +17,6 @@ Also a researcher, AI reviewer, and author of seven books — including _Are You
 
 ### 🏥 Current Role
 
-**MD Health Informatics Trainee — Batch 9**  
-PGIM, University of Colombo / Ministry of Health Sri Lanka  
-_April 2026 – April 2027_
-
-| Rotation | Institution | Period |
-|---|---|---|
-| 1 | PD Office, Western Province | Apr – Jul 2026 |
-| 2 | Health Information Unit (HIU), MoH | Jul – Oct 2026 |
-| 3 | Epidemiology Unit, MoH | Oct – Nov 2026 |
-| 4 | Family Health Bureau (FHB), MoH | Nov 2026 – Jan 2027 |
-| 5 | Medical Statistics Unit (MSU), MoH | Jan – Apr 2027 |
-
 ---
 
 ### 🛠️ Tech Stack
