@@ -1,80 +1,135 @@
-# Dr. Thangarasa Jeevaraaj · Physician & Health Informatician
 
-**MBBS · MCGP · MSc Biomedical Informatics · MD Trainee, Health Informatics (Batch 9)**  
-Sri Lankan Tamil · Trincomalee, Eastern Province, Sri Lanka · SLMC Registration: 23293
+# Dr. T. JEEVARAAJ | Physician & Health Informatics Professional
 
----
+**MBBS · MCGP (Sri Lanka) · MSc Biomedical Informatics · MD Health Informatics Trainee**
 
-### About
-
-Physician with 20+ years of front-line clinical experience, currently enrolled as an **MD Health Informatics Trainee (Batch 9)** at the Postgraduate Institute of Medicine (PGIM), University of Colombo, completing structured Ministry of Health rotations across Sri Lanka's national health information institutions.
-
-I build open-source digital health tools to fill real gaps I encountered in clinical work — offline-first systems designed for district public health settings where connectivity is unreliable and specialist IT support is unavailable.
-
-Also a researcher, AI reviewer, and author of seven books — including _Are You Still Human?_ (Kindle, 2026), a literary nonfiction book on what artificial intelligence does to ordinary human relationships.
+Colombo, Sri Lanka · SLMC Registration: 23293
 
 ---
 
-### 🛠️ Tech Stack
+## About
 
-**Languages:** Python · PHP · JavaScript · HTML5 / CSS3 · SQL  
-**Frameworks & Tools:** Django · React · Node.js · Bootstrap · Chart.js  
-**Health Informatics:** DHIS2 · CanReg5 · Service Workers · IndexedDB · REST APIs  
-**Infrastructure:** GitHub Pages · Firebase · Progressive Web Apps (PWA)
+I am a medical doctor with over 19 years of clinical experience, including primary care, hospital medicine, and health information management.
 
----
+I hold postgraduate qualifications in general practice and biomedical informatics and am currently undertaking MD training in Health Informatics at the Postgraduate Institute of Medicine, University of Colombo.
 
-### 📦 Projects
+My professional interests include **clinical AI evaluation, evidence-based medicine, patient safety, health information quality, and digital health governance**.
 
-| # | Project | Type | Live |
-|---|---|---|---|
-| 01 | [OutbreakWatch](https://github.com/tjeevan/OutbreakWatch) | Disease surveillance & outbreak early-warning | [🔗 Demo](https://jeevantjr.github.io/OutbreakWatch-main/) |
-| 02 | [FloodTrackerApp](https://github.com/tjeevan/FloodTrackerApp) | Emergency management PWA for disaster health response | [🔗 Demo](https://jeevantjr.github.io/FloodTrackerApp-main/) |
-| 03 | [rdhs-stats-pwa](https://github.com/jeevantjr/rdhs-stats-pwa) | Offline-first district health statistics dashboard (RDHS Trincomalee) | [🔗 Demo](https://jeevantjr.github.io/rdhs-stats-pwa/) |
-| 04 | [vmsrdhstrinco](https://github.com/jeevantjr/vmsrdhstrinco) | Health fleet management system — vehicle scheduling & logistics | [🔗 Demo](https://jeevantjr.github.io/vmsrdhstrinco-main/) |
-| 05 | [rdtrinco](https://github.com/jeevantjr/rdtrinco) | Administrative portal for RDHS Trincomalee | — |
-| 06 | [stillhuman](https://github.com/jeevantjr/stillhuman) | drjeevaraj.com — author & professional website | [🔗 Site](https://drjeevaraj.com) |
-| 07 | [geevanathy.com](https://github.com/jeevantjr/geevanathy.com) | Earlier personal website (pre-relaunch) | — |
-| 08 | [github.io](https://github.com/jeevantjr/github.io) | Developer portfolio index | [🔗 Portfolio](https://jeevantjr.github.io/github.io/) |
+I am particularly interested in evaluating AI-generated medical information for clinical accuracy, completeness, diagnostic uncertainty, response consistency, and safety-related omissions.
+
+I also explore digital health concepts and develop independent educational prototypes to strengthen my technical skills.
 
 ---
 
-### 📄 Research & Publications
+## Clinical AI Evaluation & Research
 
-**Peer-Reviewed Papers**
+### Independent Clinical AI Content Review
 
-- **Jaffna Medical Journal** (2024) — _The Correlation Between Global Longitudinal Strain by Speckle Tracking Echocardiography and Coronary Angiogram Finding in Patients with Suspected Chronic Stable Angina Pectoris_  
-  DOI: [10.4038/jmj.v36i2.221](https://doi.org/10.4038/jmj.v36i2.221)
+[drjeevaraj.com](https://drjeevaraj.com)
 
-- **BMJ Open** (2020) — _Imputing HbA1c from capillary blood glucose levels in patients with type 2 diabetes in Sri Lanka: a cross-sectional study_  
-  PMID: [32690534](https://pubmed.ncbi.nlm.nih.gov/32690534/) · DOI: [10.1136/bmjopen-2020-038148](https://doi.org/10.1136/bmjopen-2020-038148)
+An independent educational initiative examining documented AI-generated medical responses.
 
-**Books (7 published)**  
-English literary nonfiction on Amazon · Tamil historical, epigraphic, and literary works on Noolaham Digital Library
+Areas of interest include:
 
----
+- Clinical accuracy and evidence alignment
+- Medical reasoning and diagnostic uncertainty
+- Safety-critical omissions and referral advice
+- Response consistency and query sensitivity
+- Clear, actionable healthcare communication
+- Evidence-informed recommendations for improvement
 
-### 🏆 Awards
+These reviews evaluate specific documented responses rather than making general claims about the overall performance of AI platforms.
 
-- 🥇 **State Literary Award 2023** — Ministry of University & Cultural Affairs, Sri Lanka
-- 📚 **Best Book Award × 2** — Eastern Province Tamil Literary Festival (2022, 2023)
-- 🌍 **World Bank Feature** — [Making Strides Towards a Healthier Future](https://www.worldbank.org/en/news/feature/2022/03/28/sri-lanka-making-strides-towards-a-healthier-future) (March 2022)
-- 🎖️ Certificate of Appreciation — TB Control · Eye Disease Outreach · PSSP Primary Health Care
+### LLM Reliability Research
 
----
+Presented research at **SAPMS/GCDC 2026** examining the influence of batched versus isolated query formats on source-grounded LLM-assisted ICD-O-3.2 cancer-registry coding validation.
 
-### 🔗 Connect
+The work explored coding discrepancies, repeated-response variability, and the reliability of AI-assisted validation.
 
-| | |
-|---|---|
-| 🌐 Website | [drjeevaraj.com](https://drjeevaraj.com) |
-| 💼 LinkedIn | [linkedin.com/in/geevanathy](https://www.linkedin.com/in/geevanathy/) |
-| 🤖 AI Reviewer | [drjeevaraj.com/ai-reviewer](https://drjeevaraj.com/ai-reviewer.html) |
-| 📖 Portfolio | [drjeevaraj.com/portfolio](https://drjeevaraj.com/portfolio.html) |
-| 📧 Email | tjeevaraj78@gmail.com |
-| 📚 Books | [Amazon Author Page](https://www.amazon.com/stores/author/B0H33ZVCT9/about) |
-| 🗃️ Tamil Works | [Noolaham Digital Library](https://www.noolaham.org/wiki/index.php/%E0%AE%AA%E0%AE%95%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81:%E0%AE%9C%E0%AF%80%E0%AE%B5%E0%AE%B0%E0%AE%BE%E0%AE%9C%E0%AF%8D,_%E0%AE%A4.) |
+### Postgraduate Research
+
+**Operational Governance Framework for Aggregate Health Information Systems in Preventive Care in Sri Lanka**
+
+Ongoing MD Health Informatics research at PGIM, University of Colombo.
+
+This postgraduate research is separate from my independent software prototypes and clinical AI review website.
 
 ---
 
-_Building public health tools from the clinic floor, one repository at a time._
+## Technical Interests
+
+**Health Informatics:** DHIS2 · CanReg5 · ICD-O-3.2 · Health data quality · Aggregate health information systems
+
+**Programming & Data:** SQL · Python · PHP · JavaScript · HTML/CSS · GitHub
+
+**Technologies Explored:** Django · React · Node.js · Chart.js · Progressive Web Apps · Offline-first applications
+
+---
+
+## Selected Independent Projects
+
+| Project | Focus | Link |
+|---|---|---|
+| Independent Clinical AI Content Review | Evidence-informed evaluation of AI-generated medical information | [Website](https://drjeevaraj.com) |
+| OutbreakWatch | Exploratory disease-surveillance and early-warning concept | [Repository](https://github.com/tjeevan/OutbreakWatch) |
+| FloodTrackerApp | Prototype for offline-capable disaster-response information workflows | [Repository](https://github.com/tjeevan/FloodTrackerApp) |
+
+These are independent or exploratory projects. Their inclusion does not imply institutional deployment, clinical validation, government endorsement, or operational use within public healthcare services.
+
+---
+
+## Research Publications
+
+### Peer-Reviewed Journal Articles
+
+**Jaffna Medical Journal (2024)**
+
+*The Correlation Between Global Longitudinal Strain by Speckle Tracking Echocardiography and Coronary Angiogram Finding in Patients with Suspected Chronic Stable Angina Pectoris.*
+
+[DOI: 10.4038/jmj.v36i2.221](https://doi.org/10.4038/jmj.v36i2.221)
+
+**BMJ Open (2020)**
+
+*Imputing HbA1c from capillary blood glucose levels in patients with type 2 diabetes in Sri Lanka: a cross-sectional study.*
+
+[DOI: 10.1136/bmjopen-2020-038148](https://doi.org/10.1136/bmjopen-2020-038148)
+
+[PMID: 32690534](https://pubmed.ncbi.nlm.nih.gov/32690534/)
+
+### Conference Presentation
+
+**SAPMS/GCDC 2026**
+
+Research on the effect of query format on the observed reliability of source-grounded LLM-assisted cancer-registry coding validation.
+
+---
+
+## Writing & Recognition
+
+I also write in English and Tamil on literature, history, and the human implications of technology.
+
+My publications include *Are You Still Human?* (2026), alongside Tamil historical and literary works.
+
+My writing has received recognition in Sri Lanka, including a **State Literary Award (2023)**.
+
+---
+
+## Connect
+
+- **Professional website:** [drjeevaraj.com](https://drjeevaraj.com)
+- **LinkedIn:** [linkedin.com/in/drjeevaraj](https://www.linkedin.com/in/drjeevaraj/)
+- **GitHub:** [github.com/jeevantjr](https://github.com/jeevantjr)
+- **Email:** [tjeevaraj78@gmail.com](mailto:tjeevaraj78@gmail.com)
+
+---
+
+### Professional Independence
+
+This GitHub profile presents my personal educational, research, and technical interests.
+
+Independent reviews, opinions, and personal projects described here do not represent the official views or activities of the Ministry of Health, PGIM, the University of Colombo, or any other institution.
+
+No institutional endorsement, authorization, clinical deployment, or official adoption of the listed projects is implied.
+
+Clinical AI reviews are educational evaluations of specific documented outputs and do not constitute individual medical advice or validated clinical decision-support services.
+
